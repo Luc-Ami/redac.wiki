@@ -43,4 +43,4 @@ As already said, I've limited the main menu to very few and usefull operations
 - open and save a **PDF** file
 - open an **audio** file.
 - save a sketch.
-> tip : there isn't any 'quit menu' : just click on window's close button or use the shortcut **CTRL**+**Q**. And take it easy : ** your work will automatically saved**
+> tip : there isn't any 'quit menu' : just click on window's close button or use the shortcut **CTRL**+**Q**. And take it easy : **your work will automatically saved**
