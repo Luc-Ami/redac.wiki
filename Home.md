@@ -11,7 +11,7 @@ and, of course
 - export notes, with all formattings and images, to almost all word processors, by using ms-RTF format.
 - play audio files for Social sciences transcriptions.
 - export modified PDF.
-- auto-save notes.
+- auto-save, auto-reload notes.
 
 > Redac is a project intended to students and teachers. Indeed, it's set-up on academic working-flow. Listen the course or a respondent interview, read a PDF reference document along the course, highlight inside it, build rapid sketches for ideas or teacher demos, and so on ... 
 
