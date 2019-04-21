@@ -30,7 +30,7 @@ Now, the Note editor main window, and after it, the state area and search area.
 
 # Redac workflow
 
-Here is a diagram to explain (and suggest) how you can work with Redac 
+Here is a diagram to explain (and suggest) how you can work with Redac ; the **masterpiece** is the Note editor, but the three other modules can **operate** with it.
 
 ![Redac workflow](https://nsa40.casimages.com/img/2019/04/21/190421054041234446.png)
 
