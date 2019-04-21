@@ -30,7 +30,8 @@ Now, the Note editor main window, and after it, the state area and search area.
 
 # Redac workflow
 
-todo !
+Here is a diagram to explain (and suggest) how you can work with Redac 
+
 
 # Redac menus
 
