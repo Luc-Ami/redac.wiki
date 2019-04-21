@@ -20,12 +20,12 @@ Redac is a trade-off between complete and useful features, and not so stressing 
 ![iHM preview](https://nsa40.casimages.com/img/2019/04/21/19042111032873051.png)
 
 You can recognize, from upper left corner 
-- the classic "sandwich" button to call the sole menu.
-- near the sandwich, a so classic preferences button ... to invoke very few preferences ;-)
-- and now 3 buttons to switch between Note editor, PDF reader/editor and Sketch edior.
-- near preference button, the complete path to the current file, and its state (saved or modified)
-And now, just bottom, the very classic toolbar : move your mouse pointer over buttons to get an help bubble.
-Now, the Note editor main window, and after it, the state area and search area.
+- the classic **"sandwich"** button to call the sole menu.
+- near the sandwich, a so classic **preferences button** ... to invoke very few preferences ;-)
+- and now 3 buttons to **switch** between Note editor, PDF reader/editor and Sketch edior.
+- near preference button, the **complete path** to the current file, and its state (saved or modified)
+And now, just bottom, the very classic **toolbar** : move your mouse pointer over buttons to get an help bubble.
+Now, the Note editor **main window**, and after it, the **status bar** and **search area**.
 > tip : there is various shortcuts ; if you press simultaneously **CTRL**+**F1**, you get a dialog with ALL other shortcuts.
 
 # Redac workflow
