@@ -10,11 +10,35 @@ and, of course
 - interconnect Notes, PDF and sketches.
 - export notes, with all formattings and images, to almost all word processors, by using ms-RTF format.
 - play audio files for Social sciences transcriptions.
-- export modifyed PDF.
+- export modified PDF.
 
-> Redac is a project intended to students and teachers. Indeed, it's set-up on academic working-flow. Listen the course or a respondant interview, read a PDF reference document along the course, higlight inside it, build rapid sketches for ideas or teacher demos, and so on ... 
+> Redac is a project intended to students and teachers. Indeed, it's set-up on academic working-flow. Listen the course or a respondent interview, read a PDF reference document along the course, highlight inside it, build rapid sketches for ideas or teacher demos, and so on ... 
 
 # Redac IHM
-Redac is a small utility : full Gtk3, but less 300 Kb on 64 bits system ! I like ElementaryOs and Apple's guidelines. So, there isn't any global menu, dont't search for it ;-)
+Redac is a small utility : full Gtk3, but less than 300 Kb on 64 bits system ! I like ElementaryOs and Apple's guidelines. So, there isn't any global menu, don’t search for it ;-)
 Redac is a trade-off between complete and useful features, and not so stressing interface, with as less if possible buttons.
 ![iHM preview](https://nsa40.casimages.com/img/2019/04/21/19042111032873051.png)
+
+You can recognize, from upper left corner 
+- the classic "sandwich" button to call the sole menu.
+- near the sandwich, a so classic preferences button ... to invoke very few preferences ;-)
+- and now 3 buttons to switch between Note editor, PDF reader/editor and Sketch edior.
+- near preference button, the complete path to the current file, and its state (saved or modified)
+And now, just bottom, the very classic toolbar : move your mouse pointer over buttons to get an help bubble.
+Now, the Note editor main window, and after it, the state area and search area.
+> tip : there is various shortcuts ; if you press simultaneously **CTRL**+**F1**, you get a dialog with ALL other shortcuts.
+
+# Redac workflow
+
+todo !
+
+# Redac menus
+
+As already said, I've limited the main menu to very few and usefull operations
+- set-up a **new** note
+- open a **previous** note
+- **merge** with a text file.
+- open and save a **PDF** file
+- open an **audio** file.
+- save a sketch.
+> tip : there isn't any 'quit menu' : just click on window's close button or use the shortcut **CTRL**+**Q**. And take it easy : ** your work will automatically saved**
