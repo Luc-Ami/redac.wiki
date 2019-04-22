@@ -18,6 +18,20 @@ Of course, you can navigate ! With the mouse and the sliders, you can scroll ins
 - **Home** key to jump to _first_ page, **end** key to jump to _last_ page.
 
 Another navigation feature can be done by **directly typing # page** to jump in status bar.
+![page jump to](https://nsa40.casimages.com/img/2019/04/22/190422110311143399.png)
+
+Another keyboard shortcut : you can zoom in with **CTRL**+**+** combination, and zoom out with **CTRL**+**-**.
 
 > **Reminder : rectangular selection**. Please note that, for now, selections inside PDF are only **rectangular**. You can't, for example, select text _char by char_ (but of course you **can** select text !). How to set-up a rectangular selection ? **Only** with mouse. Move mouse pointer to _upper-left corner_ of rectangular area, click left button (and don't release it !), drag mouse to _bottom-right corner_, release left button. During the mouse drag, a colored rectangle is drawn on PDF. Once the mouse button is released, the content of area is _automatically_ copied to clipboard.
 
+# right-click menu
+You can achieve various operations, by right-click on annotations or highlighted areas.
+- **annotations :** right-click to remove, modify text or change color.
+- **highlighted areas :** right-click to remove or change color. 
+
+# how to ...
+- **hightlight :** choose a color with color button, choose star button (= button to select highlight), draw a rectangular selection. 
+- **select text :** choose "text selection" button, draw a rectangular selection. Once done, the text within rectangular selection (and _only_ the text) is available in clipboard, and can be pasted inside current note.
+- **snapshot :** choose "camera" button, draw a rectangular selection. Once done, the area, is copied _as an image_ to clipboard, and can be pasted inside current note or current sketch.
+- **annotatate :** choose a color, click on "annotation" button, left-click to "pin" the upper-left corner of the annotation ; a new dialog appears, and you can type the annotation's content. _Please note : annotation aren't blocks of text, they are revealed when you over them with you "normal" PDF reader_
+- **undo :** click on **undo** button, or use the key-combination **CTRL+Z**.
