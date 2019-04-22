@@ -37,5 +37,5 @@ You can achieve various operations, by right-click on annotations or highlighted
 - **hightlight :** choose a color with color button, choose star button (= button to select highlight), draw a rectangular selection. 
 - **select text :** choose "text selection" button, draw a rectangular selection. Once done, the text within rectangular selection (and _only_ the text) is available in clipboard, and can be pasted inside current note.
 - **snapshot :** choose "camera" button, draw a rectangular selection. Once done, the area, is copied _as an image_ to clipboard, and can be pasted inside current note or current sketch.
-- **annotatate :** choose a color, click on "annotation" button, left-click to "pin" the upper-left corner of the annotation ; a new dialog appears, and you can type the annotation's content. _Please note : annotation aren't blocks of text, they are revealed when you over them with you "normal" PDF reader_
+- **annotate :** choose a color, click on "annotation" button, left-click to "pin" the upper-left corner of the annotation ; a new dialog appears, and you can type the annotation's content. _Please note : annotation aren't blocks of text, they are revealed when you over them with you "normal" PDF reader_
 - **undo :** click on **undo** button, or use the key-combination **CTRL+Z**.
