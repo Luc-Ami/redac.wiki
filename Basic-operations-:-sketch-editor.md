@@ -16,3 +16,8 @@ As usual, you can undo with the key combination **CTRL+Z**. And, it's possible t
 
 # right-click menu
 When you right-click anywhere on sketch area, a **pop-up** menu is displayed : is intended to **paste** images from clipboard. For example, you've shooted an image in the current PDF, and then, you want to _paste_ it in sketch panel in order to add some arrows, comments and so on ; once finished, you take a snapshot of your beautiful sketch, and _paste_ it inside your current **note**. 
+
+# how to ...
+- **draw something** : choose a **color** (color button). Click on **pencil** button. Then, choose, if you want, a pen width. you can choose it with the **preferences** menu, or simply by keyboard shortcuts (**CTRL +**  and **CTRL -**). The pen width will be displayed in status bar. Then, left click, and without release button, drag the mouse where you want ...
+- **set-up text annotation** : choose color, click on  **annotation** button. Click where you want to "pin" the left-top corner of your text annotation. A dialog appears : type your text, and, if you want, change the font typeface and size.
+- **take a snapshot** : activate the snapshot button. Then, set-up a rectangular selection. The selection is copied to the clipboard as an image, and can be pasted, for example, in your note (shortcut to paste inside note : **CTRL V**).
