@@ -24,5 +24,5 @@ You can find four tabs : file management, editor, PDF management, sketches, audi
 - **editor** : choose your prefered font, pen-color, paper color.
 > tip : the font choice is also exported to MS-RTF brother file.
 - **PDF management** : choose paper color.
-- **Sketches** : choose paper and pen color, pen width, prefered font for annotations.
+- **Sketches** : choose paper color, pen width, prefered font for annotations.
 - **audio** : choose audio navigation settings, jump's gaps and so-on.
