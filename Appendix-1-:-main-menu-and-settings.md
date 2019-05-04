@@ -18,3 +18,11 @@ Of course, you _can_ change it, see below.
 - **Help** : keyboard shortcuts and traditonnal 'about' dialog.
 
 # settings #
+
+You can find four tabs : file management, editor, PDF management, sketches, audio.
+- **file management** : here we can setup, activate, de-activate things like auto-reload, auto-saving ...
+- **editor** : choose your prefered font, pen-color, paper color.
+> tip : the font choice is also exported to MS-RTF brother file.
+- **PDF management** : choose paper color.
+- **Sketches** : choose paper and pen color, pen width, prefered font for annotations.
+- **audio** : choose audio navigation settings, jump's gaps and so-on.
