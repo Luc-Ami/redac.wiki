@@ -16,8 +16,8 @@ and, of course
 > Redac is a project intended to students and teachers. Indeed, it's set-up on academic working-flow. Listen the course or a respondent interview, read a PDF reference document along the course, highlight inside it, build rapid sketches for ideas or teacher demos, and so on ... 
 
 # Redac IHM
-Redac is a small utility : full Gtk3, but less than 300 Kb on 64 bits system ! I like ElementaryOs and Apple's guidelines. So, there isn't any global menu, don’t search for it ;-)
-Redac is a trade-off between complete and useful features, and not so stressing interface, with as less if possible buttons.
+Redac is a small utility : full Gtk3, but less than 900 Kb on 64 bits system ! I like ElementaryOs and Apple's guidelines. So, there isn't any global menu, don’t search for it ;-)
+Redac is a trade-off between complete and useful features, and not so stressing interface, with as less as possible buttons.
 ![iHM preview](https://nsa40.casimages.com/img/2019/04/21/19042111032873051.png)
 
 You can recognize, from upper left corner 
@@ -25,7 +25,7 @@ You can recognize, from upper left corner
 
 - the classic **"sandwich"** button to call the sole menu.
 - near the sandwich, a so classic **preferences button** ... to invoke very few preferences ;-)
-- and now 3 buttons to **switch** between Note editor, PDF reader/editor and Sketch editor.
+- and now 3 buttons (_tabs_) to **switch** between Note editor, PDF reader/editor and Sketch editor.
 - near preference button, the **complete path** to the current file, and its state (saved or modified)
 And now, just bottom, the very classic **toolbar** : move your mouse pointer over buttons to get an help bubble.
 Now, the Note editor **main window**, and after it, the **status bar** and **search area**.
@@ -46,4 +46,5 @@ As already said, I've limited the main menu to very few and usefull operations
 - open and save a **PDF** file
 - open an **audio** file.
 - save a sketch.
+- help menu.
 > tip : there isn't any 'quit menu' : just click on window's close button or use the shortcut **CTRL**+**Q**. And take it easy : **your work will automatically saved**
