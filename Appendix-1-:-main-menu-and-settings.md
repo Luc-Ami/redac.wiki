@@ -15,7 +15,7 @@ Of course, you _can_ change it, see below.
 - **PDF** : you can open a standard PDF file, and, if you modify it, for example by setting text annotations, you can _save the modified PDF_. The _modified_ PDF remains a _true PDF_, perfectly readable by any PDF reader.
 - **Audio** : load or close an audio file. For now, I've only allowed those audio formats : `Wav, Mp3, M4a, Ogg, Wma.`
 - **Sketch** : save your beautiful sketch, or 'wipe' it.
-- **Help** : keyboard shortcuts and traditonnal 'about' dialog.
+- **Help** : keyboard shortcuts, launch web browser to access this Wiki and traditonnal 'about' dialog.
 
 # settings #
 
