@@ -1,5 +1,10 @@
 # Main menu #
 Redac dont'use use _standard_ menus, but, like in most Web browser now, a _sandwich_ menu. I've in mind to keep only _few_ options in menus. For example, there isn't any _quit_ menu. Why ? To reduce main menu size and because Redac auto-saves your job (and even _auto name_ it !).
+
+The **sandwich** menu is the button at left :
+
+![image2](https://nsa40.casimages.com/img/2019/05/07/190507023749132223.png)
+
 Here is submenus, from top to bottom : 
 
 - **New** : auto-save current note, clear all text datas, and set-up automatically a new name, upon the current system time. Example of  name : 
@@ -20,6 +25,11 @@ Of course, you _can_ change it, see below.
 # settings #
 
 You can find four tabs : file management, editor, PDF management, sketches, audio.
+
+The _settings_ button is near, just after the **sandwich** button :  
+
+![image2](https://nsa40.casimages.com/img/2019/05/07/190507023749132223.png)
+
 - **file management** : here we can setup, activate, de-activate things like auto-reload, auto-saving ...
 - **editor** : choose your prefered font, pen-color, paper color.
 > tip : the font choice is also exported to MS-RTF brother file. For example, if your default font with Redac is **Lucida Grande**, the same font will be used by the word processor which imports the file.
