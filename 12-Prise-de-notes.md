@@ -54,7 +54,7 @@ Exemple : le document ci-dessous provient du Ministère (français) de la Justi
 4. Je lui donne le style « citation » en cliquant sur le bouton `[‘’]`
 
 ![citation étape 4](https://nsa40.casimages.com/img/2019/05/14/190514115318499484.png)
->NB : lors de l’exportation sous le format ms-RTF, la style est intégré, et vous retrouverez ce paragraphe en caractères non-proportionnels (style courrier), sur fond gris. Comme il s’agit d’un « style », il peut être modifié dans le traitement de texte afin de correspondre à vos habitudes. Le logiciel de traitement de texte affichera **redac-quotation** comme style de paragraphe. Dès lors, vous pourrez arranger, « à votre sauce » ce style de paragraphe si vous n’aimez pas les fonds gris, par exemple.
+>NB : lors de l’exportation sous le format ms-RTF, la style est intégré, et vous retrouverez ce paragraphe en caractères non-proportionnels (style courrier), sur fond gris. Comme il s’agit d’un « style », il peut être modifié dans le traitement de texte afin de correspondre à vos habitudes. Le logiciel de traitement de texte affichera **redac-Quotation** comme style de paragraphe. Dès lors, vous pourrez arranger, « à votre sauce » ce style de paragraphe si vous n’aimez pas les fonds gris, par exemple.
 
 Résultat final : note importée dans LibreOffice !
 
