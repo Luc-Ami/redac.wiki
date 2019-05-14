@@ -72,4 +72,4 @@ De gauche à droite : vitesse de lecture audio, bouton lecture/pause, compteur 
 ![image6](https://nsa40.casimages.com/img/2019/05/07/190507030314215470.png)
 On indique le paragraphe courant, le _nombre de caractères_ que contient le fichier de notes et le _nombre de mots_. Dans la zone juste après, on dispose d’un **outil de recherche**, qui fonctionne (mais de manière un peu différente) dans le document « notes » et dans les fichiers PDF. Enfin, on peut, et _seulement_ dans la partie « notes », remplacer par un texte que l'on saisit dans la zone suivante. L’icône à droite indique que le mode de sauvegarde automatique a été activé. Deux autres icônes d’état peuvent s’afficher : document PDF modifié, mode « repeat » audio activé.
 
-[suite : prise de notes ] (https://github.com/Luc-Ami/redac/wiki/12-Prise-de-notes)
+[Suite : prise de notes](https://github.com/Luc-Ami/redac/wiki/12-Prise-de-notes)
