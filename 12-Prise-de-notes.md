@@ -59,6 +59,5 @@ Exemple : le document ci-dessous provient du Ministère (français) de la Justi
 Résultat final : note importée dans LibreOffice !
 
 ![citation étape 5](https://nsa40.casimages.com/img/2019/05/14/190514115614667024.png)
-
-[https://github.com/Luc-Ami/redac/wiki/13-Module-r%C3%A9f%C3%A9rence-PDF](Suite : module PDF)
+[Suite : module PDF](https://github.com/Luc-Ami/redac/wiki/13-Module-r%C3%A9f%C3%A9rence-PDF)
 
