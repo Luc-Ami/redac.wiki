@@ -28,3 +28,21 @@ Les possibilités d’édition sont limitées à :
 
 - à l’aide du bouton « `sandwich` », possibilité de **sauvegarder** le PDF avec **toutes ses modifications**, qui sera alors lisible dans Evince, Qpdf, Okular, etc. Dès lors que le PDF a été modifié, une petite icône d’avertissement s’affiche dans la barre d’état.
 - avec le bouton « `préférences` », possibilité de configurer le logiciel pour que le dernier PDF utilisé soit **automatiquement rechargé** en début de session.
+
+## Exemple de travail sur un PDF
+
+![PDF_modifie](https://nsa40.casimages.com/img/2019/05/14/190514042455122935.png)
+
+Ce document PDF (le nom du document PDF se lit_ en bas à gauche de la barre d’état_.), est en cours de **modification** : j’ai **surligné** en vert fluo une section de texte ; Vous noterez un _point d’exclamation_ sur fond rouge, près du nom du fichier PDF, qui vous _avertit_ que le document a été _modifié_, et que vous pourriez, si vous le souhaitez, le sauvegarder. Dans le cas contraire, le document d’origine reste inchangé, et vos modifications sont _perdues_ lorsque vous quittez Redac. 
+>L’icône « PDF » à droite est un second rappel du fait que le document a été modifié.
+
+La petite « **bulle** » orange près de la fin du 1er paragraphe est une **annotation** standard. Son contenu peut-être _modifié_ en faisant un `clic-droit`.
+
+Vous devinez que le **choix des couleurs** des annotations et des surlignages est **libre**, et peut en outre être modifié ultérieurement (clic-droit sur l’annotation ou la partie surlignée).
+
+Si vous choisissez d'enregistrer le PDF modifié, tous ces ajouts seront affichés (note, surlignage), dans tout visualiseur de PDF, comme Evince, Qpdf, Okular … 
+Exemple, document modifié par Redac et affiché par Evince (« visionneur de documents » de Gnome) :
+![Evince](https://nsa40.casimages.com/img/2019/05/14/190514043100118403.png)
+
+
+Exemple, document modifié par Redac et affiché par Evince (« visionneur de documents » de Gnome) :
