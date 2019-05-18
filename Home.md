@@ -4,5 +4,5 @@ Welcome to the **Redac** wiki! Bienvenue sur le Wiki de **Redac** !
 
 [English version](https://github.com/Luc-Ami/redac/wiki/1-Home)
 
-[Version française](https://github.com/Luc-Ami/redac/wiki/11-Page-d'accueil)
+[Version française](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
 
