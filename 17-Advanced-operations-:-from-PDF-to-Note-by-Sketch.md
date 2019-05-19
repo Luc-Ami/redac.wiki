@@ -1,7 +1,7 @@
 The purpose of this section is to show you how to use copy/paste capacities between other applications and Eedac, between Redac's modules (Note, Reference, Sketch).
 
 ## Simple how to
-For your convenience, please, open a PDF with embedded images. Once done, switch to the "reference" module. Scroll to a PD section with text and images, like on this screenshot.
+For your convenience, please, open a PDF with embedded images. Once done, switch to the "reference" module. Scroll to a PDF section with text and images, like on this screenshot.
 
 ![PDF Payne 2005](https://nsa40.casimages.com/img/2019/05/18/19051810592411789.png)
 
@@ -19,7 +19,7 @@ Here is a screenshot
 
 ![Image pasted from PDF](https://nsa40.casimages.com/img/2019/05/18/190518110755749194.png)
 
-Now we can play with two tools : the pencil, and the text annotatino tool (and of course the color button !).
+Now we can play with two tools : the pencil, and the text annotation tool (and of course the color button !).
 Please see the result (for me) 
 
 ![sketch PDF screenshot modified](https://nsa40.casimages.com/img/2019/05/18/190518111557978338.png)
