@@ -31,3 +31,5 @@ Image : dialog
 Image : result, annotation with choosen font and color : 
 ![mix](https://nsa40.casimages.com/img/2019/04/22/19042206095147134.png)
 - **take a snapshot** : activate the snapshot button. Then, set-up a rectangular selection. The selection is copied to the clipboard as an image, and can be pasted, for example, in your note (shortcut to paste inside note : **CTRL V**).
+
+[Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
