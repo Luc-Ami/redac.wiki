@@ -61,3 +61,4 @@ Résultat final : note importée dans LibreOffice !
 ![citation étape 5](https://nsa40.casimages.com/img/2019/05/14/190514115614667024.png)
 [Suite : module PDF](https://github.com/Luc-Ami/redac/wiki/13-Module-r%C3%A9f%C3%A9rence-PDF)
 
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
