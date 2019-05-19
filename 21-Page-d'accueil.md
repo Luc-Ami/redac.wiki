@@ -1,5 +1,6 @@
-# Page d'accueil #
-
+## Sommaire ##
+- Présentation générale : cette page
+- 
 Ceci est la page d'accueil de la version française du Wiki. Sachez que vous trouverez un **tutoriel** au format LibreOffice .ODT dans le paquet source de Redac.
 Cependant, les pages en français seront assez différentes des versions en anglais.
 
