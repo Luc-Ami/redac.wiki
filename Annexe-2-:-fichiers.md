@@ -4,3 +4,5 @@ Redac utilise 2 formats de fichiers en parallèle :
 > l’exportation fonctionne, et a été testée avec Abiword (3.x+), LibreOffice (5.x+), OnlyOffice. Mais certains logiciels peuvent éprouver des difficultés, à signaler pour faire progresser Redac !
 
 - Redac dispose bien évidemment d’un fichier « caché » enregistrant des paramètres comme la position de la fenêtre du programme,  les préférences, etc. Ce fichier caché est à l’emplacement habituel prévu sur un système conforme aux spécifications Freedesktop. 
+
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
