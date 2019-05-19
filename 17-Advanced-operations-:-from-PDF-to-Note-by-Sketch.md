@@ -31,3 +31,5 @@ And, once again, select the image, but the **modified** one, inside Sketch modul
 ## More Complex how to
 
 Here we play with copy/paste between Redac and other applications.
+
+[Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
