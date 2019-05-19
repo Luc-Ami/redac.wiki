@@ -25,3 +25,4 @@ Here is the previous file, exported as ms-RTF, and loaded with LibreOffice
 
 > disclaimer : due to my coding skills, some formating (like highlighting) seems better imported by Abiword than LibreOffice. I work on this issue, be patient ... 
 
+[Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
