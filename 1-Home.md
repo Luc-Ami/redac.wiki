@@ -2,6 +2,7 @@
 ## Index 
 - Presentation : current page
 - [Basic operations : Note editor](https://github.com/Luc-Ami/redac/wiki/11-Basic-operations-:-note-editor)
+- [Basic operations : PDF reader editor](https://github.com/Luc-Ami/redac/wiki/12-Basic-operations-:-PDF-reader-editor)
 - 
 
 ![Redac Icon](https://nsa40.casimages.com/img/2019/04/21/190421110735999272.png)
