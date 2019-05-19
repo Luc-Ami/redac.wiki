@@ -6,6 +6,9 @@
 - [Prise de notes](https://github.com/Luc-Ami/redac/wiki/22-Prise-de-notes) 
 - [Module référence-PDF](https://github.com/Luc-Ami/redac/wiki/23-Module-r%C3%A9f%C3%A9rence-PDF)
 - [Croquis](https://github.com/Luc-Ami/redac/wiki/24-Module-croquis)
+- [Lecteur audio](https://github.com/Luc-Ami/redac/wiki/25-Lecteur-audio)
+
+**Opérations avancées**
 - 
 Ceci est la page d'accueil de la version française du Wiki. Sachez que vous trouverez un **tutoriel** au format LibreOffice .ODT dans le paquet source de Redac.
 Cependant, les pages en français seront assez différentes des versions en anglais.
