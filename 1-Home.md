@@ -6,6 +6,7 @@
 - [Basic operations : Sketch editor](https://github.com/Luc-Ami/redac/wiki/13-Basic-operations-:-sketch-editor)
 - [Basic operations : Audio player](https://github.com/Luc-Ami/redac/wiki/14-Basic-operations-:-audio-player)
 - [Advanced operations : search & replace](https://github.com/Luc-Ami/redac/wiki/16-Advanced-operations-:-search,-replace)
+- [Advanced operations : from PDF to Note by Sketch](https://github.com/Luc-Ami/redac/wiki/17-Advanced-operations-:-from-PDF-to-Note-by-Sketch)
 - 
 
 ![Redac Icon](https://nsa40.casimages.com/img/2019/04/21/190421110735999272.png)
