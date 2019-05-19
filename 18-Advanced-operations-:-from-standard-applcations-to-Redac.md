@@ -20,3 +20,5 @@ Here is the result
 ![Wikipedia pasted image](https://nsa40.casimages.com/img/2019/05/18/190518032739590806.png)
 
 > for current release, we can't copy/paste an image FROM the "Note" module, sorry.
+
+[Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
