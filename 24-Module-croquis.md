@@ -10,3 +10,6 @@ Il s’agit d’un outil de _griffonnage_ extrêmement basique : il ne permet q
 **Exemple complet :**
 
 1ère phase : le document est chargé dans le module PDF
+**à faire !**
+
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
