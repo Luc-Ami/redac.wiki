@@ -32,3 +32,5 @@ Sélectionnez cette image modifiée, dans le module Croquis. Revenez au module N
 ## Un tutoriel plus complexe
 
 Nous allons nous entraîner au copié/collé entre Redac et les autres applications.
+
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
