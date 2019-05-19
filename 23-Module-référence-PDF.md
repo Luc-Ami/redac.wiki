@@ -46,3 +46,5 @@ Exemple, document modifié par Redac et affiché par Evince (« visionneur de d
 
 
 Exemple, document modifié par Redac et affiché par Evince (« visionneur de documents » de Gnome) :
+
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
