@@ -9,6 +9,8 @@
 - [Lecteur audio](https://github.com/Luc-Ami/redac/wiki/25-Lecteur-audio)
 
 **Opérations avancées**
+
+- [Du PDF au croquis et retour à la note](https://github.com/Luc-Ami/redac/wiki/26-Mode-avanc%C3%A9-:-du-PDF-au-croquis-et-retour-%C3%A0-la-Note)
 - 
 Ceci est la page d'accueil de la version française du Wiki. Sachez que vous trouverez un **tutoriel** au format LibreOffice .ODT dans le paquet source de Redac.
 Cependant, les pages en français seront assez différentes des versions en anglais.
