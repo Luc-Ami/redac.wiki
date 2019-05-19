@@ -7,7 +7,10 @@
 - [Basic operations : Audio player](https://github.com/Luc-Ami/redac/wiki/14-Basic-operations-:-audio-player)
 - [Advanced operations : search & replace](https://github.com/Luc-Ami/redac/wiki/16-Advanced-operations-:-search,-replace)
 - [Advanced operations : from PDF to Note by Sketch](https://github.com/Luc-Ami/redac/wiki/17-Advanced-operations-:-from-PDF-to-Note-by-Sketch)
-- 
+- [Advanced operations : from standard applcations to Redac](https://github.com/Luc-Ami/redac/wiki/18-Advanced-operations-:-from-standard-applcations-to-Redac)
+
+**Apendix**
+
 
 ![Redac Icon](https://nsa40.casimages.com/img/2019/04/21/190421110735999272.png)
 Redac is a small project, intended to give Gnu/linux users a swiss-knife tool to 
