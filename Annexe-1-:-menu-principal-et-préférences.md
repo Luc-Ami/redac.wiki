@@ -42,3 +42,4 @@ Les deux autres options (demander confirmation avant de quitter/écraser) sont �
 - **Audio** : réglages fins des sauts avant et arrière, et, plus important, du petit retour arrière activé par la touche pause/lecture. > En effet, quand on transcrit un entretien, il est pertinent de reprendre la lecture un peu avant le point d’arrêt pour ne pas perdre le fil des réponses.
 On peut également activer le retour automatique au début du fichier audio (mais retour en mode « pause »).
 
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
