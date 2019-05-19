@@ -20,3 +20,5 @@ Voici le résultat
 ![Wikipedia pasted image](https://nsa40.casimages.com/img/2019/05/18/190518032739590806.png)
 
 > Pour l'heure, il n'est pas encore possible de copier/coller une **image** depuis le module de prise de notes de Redac, désolé.
+
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
