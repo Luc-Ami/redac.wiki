@@ -1,17 +1,20 @@
 # Welcome to the redac wiki!
 ## Index 
+**Basic**
 - Presentation : current page
 - [Basic operations : Note editor](https://github.com/Luc-Ami/redac/wiki/11-Basic-operations-:-note-editor)
 - [Basic operations : PDF reader editor](https://github.com/Luc-Ami/redac/wiki/12-Basic-operations-:-PDF-reader-editor)
 - [Basic operations : Sketch editor](https://github.com/Luc-Ami/redac/wiki/13-Basic-operations-:-sketch-editor)
 - [Basic operations : Audio player](https://github.com/Luc-Ami/redac/wiki/14-Basic-operations-:-audio-player)
+
+**Advanced**
 - [Advanced operations : search & replace](https://github.com/Luc-Ami/redac/wiki/16-Advanced-operations-:-search,-replace)
 - [Advanced operations : from PDF to Note by Sketch](https://github.com/Luc-Ami/redac/wiki/17-Advanced-operations-:-from-PDF-to-Note-by-Sketch)
 - [Advanced operations : from standard applications to Redac](https://github.com/Luc-Ami/redac/wiki/18-Advanced-operations-:-from-standard-applications-to-Redac)
 
-**Apendix**
+**Appendix**
 - [Main menu and settings](https://github.com/Luc-Ami/redac/wiki/Appendix-1-:-main-menu-and-settings)
-- 
+- [Files](https://github.com/Luc-Ami/redac/wiki/Appendix-2-:-files)
 
 ![Redac Icon](https://nsa40.casimages.com/img/2019/04/21/190421110735999272.png)
 Redac is a small project, intended to give Gnu/linux users a swiss-knife tool to 
