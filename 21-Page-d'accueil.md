@@ -16,7 +16,7 @@
 **Annexes**
 
 - [Menu principal et préférences](https://github.com/Luc-Ami/redac/wiki/Annexe-1-:-menu-principal-et-pr%C3%A9f%C3%A9rences)
-- 
+- [Fichiers](https://github.com/Luc-Ami/redac/wiki/Annexe-2-:-fichiers)
 
 Ceci est la page d'accueil de la version française du Wiki. Sachez que vous trouverez un **tutoriel** au format LibreOffice .ODT dans le paquet source de Redac.
 Cependant, les pages en français seront assez différentes des versions en anglais.
