@@ -15,3 +15,5 @@ Principes :  X1,0 = vitesse normale, x1,2 = accélérée de 20 %, x0,8 ralentie
 - le fonctionnement de la touche « lecture/pause » `[>]` est adaptée au travail de transcription d’entretiens : en effet, la mise en pause fait reculer la lecture de quelques secondes (cette valeur se règle via le menu préférences).
 - on peut faire des sauts avant/arrière : la valeur du saut se règle également via le `menu préférences`.
 - enfin, le dernier bouton à droite permet d’accéder **directement** à une plage particulière.
+
+[Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
