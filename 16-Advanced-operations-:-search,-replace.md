@@ -11,4 +11,5 @@ There is a "magic" shortcut : select a word or a text in the Note module, and, t
 > the replacement can be cancelled with `[CTRL]`+`[Z]` keyboard shortcut, or a click on `[undo]` button.
 # PDF : search
 In PDF documents, we can _only_ search a text. Redac runs in a slightly different way than in the Note module. When we launch a search, all hits are highlighted, and when we click on `[Previous hit]` or `[Next hit]` buttons we _jump to previous or next page with hits_.
- 
+
+[Home](https://github.com/Luc-Ami/redac/wiki/1-Home) 
