@@ -1,4 +1,7 @@
 # Welcome to the redac wiki!
+Index 
+Presentation : current page
+
 ![Redac Icon](https://nsa40.casimages.com/img/2019/04/21/190421110735999272.png)
 Redac is a small project, intended to give Gnu/linux users a swiss-knife tool to 
 - take rich text notes
