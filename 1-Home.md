@@ -10,7 +10,8 @@
 - [Advanced operations : from standard applications to Redac](https://github.com/Luc-Ami/redac/wiki/18-Advanced-operations-:-from-standard-applications-to-Redac)
 
 **Apendix**
-
+- [Main menu and settings](https://github.com/Luc-Ami/redac/wiki/Appendix-1-:-main-menu-and-settings)
+- 
 
 ![Redac Icon](https://nsa40.casimages.com/img/2019/04/21/190421110735999272.png)
 Redac is a small project, intended to give Gnu/linux users a swiss-knife tool to 
