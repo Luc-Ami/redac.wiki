@@ -31,6 +31,6 @@ Sélectionnez cette image modifiée, dans le module Croquis. Revenez au module N
 
 ## Un tutoriel plus complexe
 
-Nous allons nous entraîner au copié/collé entre Redac et les autres applications.
+Nous allons nous entraîner au copié/collé entre Redac et les autres applications. [suite ](https://github.com/Luc-Ami/redac/wiki/27-Mode-avanc%C3%A9-:-des-applications-standard-vers-Redac)
 
 [Accueil](https://github.com/Luc-Ami/redac/wiki/21-Page-d'accueil)
