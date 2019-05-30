@@ -28,8 +28,5 @@ And, once again, select the image, but the **modified** one, inside Sketch modul
 
 ![PDF by sketch to Note finalized](https://nsa40.casimages.com/img/2019/05/18/190518112247240321.png)
 
-## More Complex how to
-
-Here we play with copy/paste between Redac and other applications.
 
 [Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
