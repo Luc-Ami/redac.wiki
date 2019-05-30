@@ -23,6 +23,6 @@ Redac  as two interesting features
 Here is the previous file, exported as ms-RTF, and loaded with LibreOffice 
 ![rtf-imported](https://nsa40.casimages.com/img/2019/04/21/19042111143117090.png)
 
-> disclaimer : due to my coding skills, some formating (like highlighting) seems better imported by Abiword than LibreOffice. I work on this issue, be patient ... 
+> disclaimer : due to my coding skills, some formating (like highlighting) seems better imported by Abiword, and LibreOffice than OnlyOffice. I work on this issue, be patient ... but I focus on LibreOffice.
 
 [Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
