@@ -61,6 +61,7 @@ A côté, le bouton du menu **préférences**.
 Puis **3 onglets**, pour passer soit dans le module de _prise de notes_, soit sur le _document de référence en PDF_, soit pour passer au module de _dessin/croquis_.
 Enfin, à droite, le **chemin d’accès d’accès complet** au fichier actuellement utilisé, et tout à droite, un **indicateur** rouge/vert signalant si le fichier a été sauvegardé (en vert) ou s’il a été modifié depuis la dernière sauvegarde (en rouge).
 
+
 Passons maintenant à la barre d’outils principale, non détachable :
 ![image3](https://nsa40.casimages.com/img/2019/05/07/190507024638213793.png)
 
@@ -91,6 +92,11 @@ Enfin, le dernier bouton permet de choisir, à l’aide du **sélecteur de palet
 **Les boutons et affichages qui suivent ne concernent que le module « audio » :**
 ![image5](https://nsa40.casimages.com/img/2019/05/07/190507030136607441.png)
 De gauche à droite : vitesse de lecture audio, bouton lecture/pause, compteur indiquant la position courante/la durée du média, bouton de saut arrière, bouton de saut avant, et enfin, bouton d’accès direct à une zone du média.
+
+La disposition a été très légèrement modifiée pour la version 0.2, car le bouton d'appel du menu prinicpal et celui pour appeller le dialogue des préférences sont passés à droite, tandis que le titre du document et les touches de bascule entre les modes édition/document/Croquis ont migré dans la barre de titre de la fenêtre du programme. L'icône représentant un saut direct à une plage audio a été modifiée. Nouvelle présentation
+
+![Barre supérieur v0.2](https://nsa40.casimages.com/img/2021/05/01/210501115717842522.png)
+
 
 **Et pour finir, la barre d’état, tout en bas :**
 ![image6](https://nsa40.casimages.com/img/2019/05/07/190507030314215470.png)
