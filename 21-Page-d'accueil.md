@@ -42,7 +42,13 @@ Deux objectifs ont été fixés: tout d’abord, avoir l’ensemble des fonction
 Pour appeler l’aide : combinaison de touche style _Gnome_, c’est-à-dire touches `[CTRL]+[F1]` ou `[F1]`
 > Astuce : tous les éléments de l’interface disposent de bulles d’aide pour vous indiquer leur usage. Il suffit de laisser le pointeur de la souris au-dessus de l’élément pour obtenir cette aide contextuelle.
 
+**Version 0.1**
+
 ![IHM](https://nsa40.casimages.com/img/2019/05/07/19050702315712784.png)
+
+**Version 0.2**
+
+![Redac c0.2 vue ensemble](https://nsa40.casimages.com/img/2021/05/01/210501112917762557.png)
 
 L’interface s’adapte au thème : quand ce dernier est clair, les icônes des boutons sont noirs ou gris foncés, et quand le thème est sombre, elles passent au blanc ou gris-clair. 
 
