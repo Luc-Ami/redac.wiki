@@ -93,13 +93,16 @@ Enfin, le dernier bouton permet de choisir, à l’aide du **sélecteur de palet
 ![image5](https://nsa40.casimages.com/img/2019/05/07/190507030136607441.png)
 De gauche à droite : vitesse de lecture audio, bouton lecture/pause, compteur indiquant la position courante/la durée du média, bouton de saut arrière, bouton de saut avant, et enfin, bouton d’accès direct à une zone du média.
 
-La disposition a été très légèrement modifiée pour la version 0.2, car le bouton d'appel du menu prinicpal et celui pour appeller le dialogue des préférences sont passés à droite, tandis que le titre du document et les touches de bascule entre les modes édition/document/Croquis ont migré dans la barre de titre de la fenêtre du programme. L'icône représentant un saut direct à une plage audio a été modifiée. Nouvelle présentation
+La disposition a été très légèrement **modifiée pour la version 0.2**, car le bouton d'appel du menu prinicpal et celui pour appeller le dialogue des préférences sont passés à droite, tandis que le titre du document et les touches de bascule entre les modes édition/document/Croquis ont migré dans la barre de titre de la fenêtre du programme. L'icône représentant un saut direct à une plage audio a été modifiée. Nouvelle présentation
 
 ![Barre supérieur v0.2](https://nsa40.casimages.com/img/2021/05/01/210501115717842522.png)
 
 
 **Et pour finir, la barre d’état, tout en bas :**
-![image6](https://nsa40.casimages.com/img/2019/05/07/190507030314215470.png)
-On indique le paragraphe courant, le _nombre de caractères_ que contient le fichier de notes et le _nombre de mots_. Dans la zone juste après, on dispose d’un **outil de recherche**, qui fonctionne (mais de manière un peu différente) dans le document « notes » et dans les fichiers PDF. Enfin, on peut, et _seulement_ dans la partie « notes », remplacer par un texte que l'on saisit dans la zone suivante. L’icône à droite indique que le mode de sauvegarde automatique a été activé. Deux autres icônes d’état peuvent s’afficher : document PDF modifié, mode « repeat » audio activé.
+
+
+![image6](https://nsa40.casimages.com/img/2021/05/02/210502120447604914.png)
+
+On indique le paragraphe courant, le _nombre de caractères_ que contient le fichier de notes et le _nombre de mots_. Dans la zone juste après, on dispose d’un **outil de recherche**, qui fonctionne (mais de manière un peu différente) dans le document « notes » et dans les fichiers PDF. Enfin, on peut, et _seulement_ dans la partie « notes », remplacer par un texte que l'on saisit dans la zone suivante. D'autres icônes peuvent apparaître pour indiquer que le mode de sauvegarde automatique a été activé, ou que le document PDF est modifié, ou que le mode « repeat » audio a été activé.
 
 [Suite : prise de notes](https://github.com/Luc-Ami/redac/wiki/22-Prise-de-notes)
