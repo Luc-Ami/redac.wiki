@@ -12,6 +12,7 @@ Image : a PDF with two highlighted zones, two annotations (see "bubbles"). You c
 ![highlight annotate](https://nsa40.casimages.com/img/2019/04/22/19042211394776069.png)
 # tools
 The Redac's GUI adapts when you switch to PDF notebook. The only buttons available are _Undo, text-selection, snapshot, highlight, annotate, choose color_)
+
 ![Pdf tools](https://nsa40.casimages.com/img/2019/04/22/190422111917362597.png)
 
 
