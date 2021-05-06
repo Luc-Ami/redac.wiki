@@ -56,6 +56,21 @@ And now, just bottom, the very classic **toolbar** : move your mouse pointer ove
 Now, the Note editor **main window**, and after it, the **status bar** and **search area**.
 > tip : there is various shortcuts ; if you press simultaneously **CTRL**+**F1**, you get a dialog with ALL other shortcuts.
 
+**version 0.2 toolbar**
+
+![main toolbar](https://nsa40.casimages.com/img/2021/05/06/2105061027209886.png)
+
+(1) buttons : Bold, Italic, Underline
+(2) buttons : superscript, subscript, strikethrought
+(3) highlight text
+(4) set quotation style
+(5) buttons : align left, align center, align right, justify
+(6) remove all formatings
+(7) undo last operation
+(8) PDF and Sketch tools : select text (only for PDFs), screenshot, highlight text (only for PDFs), annotation, free drawing tool (only for sketches), choose colour (for highlight in Pdfs, for drawings in sketches)
+(9) Audio files tools : playing speed, play/pause, current playing position, total duration, jump backward, jump forward, goto time
+
+
 # Redac workflow
 
 Here is a diagram to explain (and suggest) how you can work with Redac ; the **masterpiece** is the Note editor, but the three other modules can **operate** with it.
