@@ -45,10 +45,25 @@ Redac is a trade-off between complete and useful features, and not so stressing 
 
 **version 0.2 headerbar**
 
-First, three buttons to change **mode** : editor mode, PDF/Document mode and sketch mode. You can access audio functions from every mode.
-In center, the current note title,
+![Header Bar](https://nsa40.casimages.com/img/2021/05/12/21051208223872634.png)
 
-and in the right : the **main menu** sandwich button followed by the **settings** button.
+(1) window's buttons (in the left side for Ubuntu)
+
+(2) button to switch to **notes editor**
+
+(3) button to switch to **reference/PDF editor**
+
+(4) button to switch to **sketch editor** 
+
+(5) path to current file (only for current **note**)
+
+(6) indicator for note's status : modified or not
+
+(7) main menu **sandwich** button
+
+(8) settings button
+
+
 
 
 **version 0.2 toolbar**
