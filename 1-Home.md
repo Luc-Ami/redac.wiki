@@ -43,7 +43,7 @@ Redac is a trade-off between complete and useful features, and not so stressing 
 
 **Version 0.2**
 
-![Screenshot Redac v 0.2](https://nsa40.casimages.com/img/2021/05/01/210501113155676751.png)
+![Screenshot Redac v 0.2](https://nsa40.casimages.com/img/2021/05/12/21051208011988514.png)
 
 You can recognize, from upper left corner 
 ![toolbars](https://nsa40.casimages.com/img/2019/04/21/190421103816252240.png)
