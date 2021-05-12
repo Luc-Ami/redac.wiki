@@ -36,9 +36,6 @@ and, of course
 Redac is a small utility : full Gtk3, but less than 900 Kb on 64 bits system ! I like ElementaryOs and Apple's guidelines. So, there isn't any global menu, don’t search for it ;-)
 Redac is a trade-off between complete and useful features, and not so stressing interface, with as less as possible buttons.
 
-**Version 0.1**
-
-![iHM preview](https://nsa40.casimages.com/img/2019/04/21/19042111032873051.png)
 
 
 **Version 0.2**
