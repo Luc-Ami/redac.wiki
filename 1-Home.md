@@ -42,30 +42,36 @@ Redac is a trade-off between complete and useful features, and not so stressing 
 
 ![Screenshot Redac v 0.2](https://nsa40.casimages.com/img/2021/05/12/21051208011988514.png)
 
-You can recognize, from upper left corner 
-![toolbars](https://nsa40.casimages.com/img/2019/04/21/190421103816252240.png)
-
-- the classic **"sandwich"** button to call the sole menu.
-- near the sandwich, a so classic **preferences button** ... to invoke very few preferences ;-)
-- and now 3 buttons (_tabs_) to **switch** between Note editor, PDF reader/editor and Sketch editor.
-- near preference button, the **complete path** to the current file, and its state (saved or modified)
-And now, just bottom, the very classic **toolbar** : move your mouse pointer over buttons to get an help bubble.
-Now, the Note editor **main window**, and after it, the **status bar** and **search area**.
-> tip : there is various shortcuts ; if you press simultaneously **CTRL**+**F1**, you get a dialog with ALL other shortcuts.
 
 **version 0.2 toolbar**
 
+
 ![main toolbar](https://nsa40.casimages.com/img/2021/05/06/2105061027209886.png)
 
+
+
+You can recognize, from upper left corner :
+
 (1) buttons : Bold, Italic, Underline
+
 (2) buttons : superscript, subscript, strikethrought
+
 (3) highlight text
+
 (4) set quotation style
+
 (5) buttons : align left, align center, align right, justify
+
 (6) remove all formatings
+
 (7) undo last operation
+
 (8) PDF and Sketch tools : select text (only for PDFs), screenshot, highlight text (only for PDFs), annotation, free drawing tool (only for sketches), choose colour (for highlight in Pdfs, for drawings in sketches)
+
 (9) Audio files tools : playing speed, play/pause, current playing position, total duration, jump backward, jump forward, goto time
+
+
+> tip : there is various shortcuts ; if you press simultaneously **CTRL**+**F1**, you get a dialog with ALL other shortcuts.
 
 
 # Redac workflow
