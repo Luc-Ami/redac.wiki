@@ -43,6 +43,14 @@ Redac is a trade-off between complete and useful features, and not so stressing 
 ![Screenshot Redac v 0.2](https://nsa40.casimages.com/img/2021/05/12/21051208011988514.png)
 
 
+**version 0.2 headerbar**
+
+First, three buttons to change **mode** : editor mode, PDF/Document mode and sketch mode. You can access audio functions from every mode.
+In center, the current note title,
+
+and in the right : the **main menu** sandwich button followed by the **settings** button.
+
+
 **version 0.2 toolbar**
 
 
