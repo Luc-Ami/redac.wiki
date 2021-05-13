@@ -24,20 +24,17 @@ When you right-click anywhere on sketch area, a **pop-up** menu is displayed : i
 # how to ...
 - **draw something** : choose a **color** (color button). Click on **pencil** button. Then, choose, if you want, a pen width. you can choose it with the **preferences** menu, or simply by keyboard shortcuts (**CTRL +**  and **CTRL -**). The pen width will be displayed in status bar. Then, left click, and without release button, drag the mouse where you want ...
 Example : 
-![hello](https://nsa40.casimages.com/img/2019/04/22/190422060607909613.png)
+![hello](https://nsa40.casimages.com/img/2021/05/13/210513030953634374.png)
 - **set-up text annotation** : choose color, click on  **annotation** button. Click where you want to "pin" the left-top corner of your text annotation. A dialog appears : type your text, and, if you want, change the font typeface and size.
 
-Image : dialog v0.1
+Image : dialog v0.2
 
-![text dialog](https://nsa40.casimages.com/img/2019/04/22/190422060821694529.png)
 
-Same dialog, v0.2
-
-![Dialog add annotation v0.2](https://nsa40.casimages.com/img/2021/05/01/210501114017934202.png)
+![Dialog add annotation v0.2](https://nsa40.casimages.com/img/2021/05/13/210513031148915610.png)
 
 
 Image : result, annotation with choosen font and color : 
-![mix](https://nsa40.casimages.com/img/2019/04/22/19042206095147134.png)
+![mix](https://nsa40.casimages.com/img/2021/05/13/210513031315895518.png)
 - **take a snapshot** : activate the snapshot button. Then, set-up a rectangular selection. The selection is copied to the clipboard as an image, and can be pasted, for example, in your note (shortcut to paste inside note : **CTRL V**).
 
 [Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
