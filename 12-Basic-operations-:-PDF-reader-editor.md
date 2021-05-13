@@ -13,7 +13,7 @@ Image : a PDF with two highlighted zones, two annotations (see "bubbles"). You c
 # tools
 The Redac's GUI adapts when you switch to PDF notebook. The only buttons available are _Undo, text-selection, snapshot, highlight, annotate, choose color_)
 
-![Pdf tools](https://nsa40.casimages.com/img/2019/04/22/190422111917362597.png)
+![Pdf tools](https://nsa40.casimages.com/img/2021/05/13/210513032710455895.png)
 
 
 # navigation inside PDF
@@ -23,7 +23,7 @@ Of course, you can navigate ! With the mouse and the sliders, you can scroll ins
 - **Home** key to jump to _first_ page, **end** key to jump to _last_ page.
 
 Another navigation feature can be done by **directly typing # page** to jump in status bar.
-![page jump to](https://nsa40.casimages.com/img/2019/04/22/190422110311143399.png)
+![page jump to](https://nsa40.casimages.com/img/2021/05/13/210513032543746061.png)
 
 Another keyboard shortcut : you can zoom in with **CTRL**+**+** combination, and zoom out with **CTRL**+**-**.
 
