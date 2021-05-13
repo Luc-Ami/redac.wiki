@@ -1,7 +1,7 @@
-# Tools available
+# Tools in sketch mode
 There are very few tools : 
 
-![sketch tools](https://nsa40.casimages.com/img/2019/04/22/190422061909492004.png)
+![sketch tools](https://nsa40.casimages.com/img/2021/05/13/210513031553975201.png)
 
 - you can choose color with usual **color button**.
 - you can use a freehand **pencil** tool.
