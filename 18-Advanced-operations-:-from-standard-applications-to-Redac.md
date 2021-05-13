@@ -19,6 +19,6 @@ Here is the result
 
 ![Wikipedia pasted image](https://nsa40.casimages.com/img/2019/05/18/190518032739590806.png)
 
-> for current release, we can't copy/paste an image FROM the "Note" module, sorry.
+> for current release, we can copy/paste an image FROM the "Note" module : here is the way to achieve that. 1/ use the mouse to select **only** an image on the note (alas, there isn't any selection color) ; 2/ then, right click and choose "copy" ; 3/ paste the image inside, for example, the sketch module.
 
 [Home](https://github.com/Luc-Ami/redac/wiki/1-Home)
