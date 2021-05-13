@@ -97,6 +97,24 @@ You can recognize, from upper left corner :
 > tip : there is various shortcuts ; if you press simultaneously **CTRL**+**F1**, you get a dialog with ALL other shortcuts.
 
 
+**Version 0.2 statusbar**
+
+![statusbar](https://nsa40.casimages.com/img/2021/05/13/210513033418682974.png)
+
+(1) various informations about current note
+
+(2) type here a word to search inside note (when you are in Note module) or inside a PDF (when your are in Reference module)
+
+(3) search results
+
+(4) buttons to jump to next or previous hit when a word has been found
+
+(5) replace button (unlocked ONLY in note module, you can't replace anything in Reference module)
+
+(6) area to type a word used to replace (unlocked ONLY in note module, you can't replace anything in Reference module)
+
+(7) another information zone
+
 # Redac workflow
 
 Here is a diagram to explain (and suggest) how you can work with Redac ; the **masterpiece** is the Note editor, but the three other modules can **operate** with it.
