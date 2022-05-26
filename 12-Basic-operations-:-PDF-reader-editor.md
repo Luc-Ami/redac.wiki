@@ -1,6 +1,6 @@
 # features
 When your use PDF features of Redac, you get a decent PDF viewer+editor. The tools available are
-- text selection (_and auto-copy to clipboard_)
+- text selection (_and auto-copy to clipboard_) ; since May 2022, the text selection tool works like Evince one : free text selection, see screenshot behind.
 - snapshot of images, texts, tables, and so on (_and auto-copy to clipboard_)
 - set-up annotations
 - highlight text or various areas
