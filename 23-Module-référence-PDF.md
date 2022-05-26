@@ -9,6 +9,12 @@ Les possibilités d’édition sont limitées à :
 - mettre une **annotation** dans le PDF (c’est une annotation, et _non_ un bloc de texte – une annotation est **compatible** avec toutes les versions de la bibliothèque Poppler – cette bibliothèque étant en retard sur son équivalent Qt utilisé par Okular, les chanceux pouvant utiliser Okular pour insérer des blocs de texte dans le PDF).
 - **sélection** libre de **texte** à l’aide de la souris, et uniquement de la souris. La sélection est copiée comme texte-brut dans le presse-papiers et ensuite, par exemple, collée dans la note en cours d’édition. C’est très utile pour insérer dans des citations, comme cela a été montré précédemment. 
 - **sélection** d’un bloc _rectangulaire_ comme **image** : c’est le moyen privilégié pour, par exemple, récupérer un graphique provenant du document PDF, et le coller dans la note.
+
+Voici un exemple de texte en cours de sélection (Mai 2022)
+
+![Sélection libre de texte sur une page PDF](https://sm3.photorapide.com/membres/5117/photos/hd/trw6sr.png)
+
+
 - **clic-droit** fonctionnel : faire un clic droit sur une annotation ou un élément surligné permet d’en changer la couleur, et, dans le cas de l’annotation, d’un modifier le contenu. Les annotations sont donc éditables.
 
 ## Fonctions avancées
