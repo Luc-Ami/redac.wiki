@@ -27,7 +27,9 @@ Another navigation feature can be done by **directly typing # page** to jump in 
 
 Another keyboard shortcut : you can zoom in with **CTRL**+**+** combination, and zoom out with **CTRL**+**-**.
 
-> **Reminder : text selection**. Please note that, since May 2022, selections inside PDF are  **free**. I've removed the previous **rectangular selection** mode. You can, now, for example, select text _char by char_  How to set-up a text selection ? **Only** with mouse. Move mouse pointer to _upper-left corner_ of rectangular area, click left button (and don't release it !), drag mouse to _bottom-right corner_, release left button. During the mouse drag,coloured lines are drawn on PDF. Once the mouse button is released, the content of area is _automatically_ copied to clipboard.
+> **Reminder : text selection**. Please note that, since May 2022, selections inside PDF are  **free**. I've removed the previous **rectangular selection** mode. You can, now, for example, select text _char by char_ .
+
+How to set-up a text selection ? **Only** with mouse. Move mouse pointer to _upper-left corner_ of area, click left button (and don't release it !), drag mouse to _bottom-right corner_, release left button. During the mouse drag, coloured lines are drawn on PDF. Once the mouse button is released, the content of area is _automatically_ copied to clipboard, and the selection lines are removed.
 Example : please see the translucent area following the mouse pointer.
 ![text selection](https://sm3.photorapide.com/membres/5117/photos/hd/trw6sr.png)
 
