@@ -8,8 +8,8 @@ When your use PDF features of Redac, you get a decent PDF viewer+editor. The too
 - edit/modify highlightings.
 - save modified PDF (_PDF remains a **true** PDF, readable and editable_).
 
-Image : a PDF with two highlighted zones, two annotations (see "bubbles"). You can notice that I use 4 different colors.
-![highlight annotate](https://nsa40.casimages.com/img/2019/04/22/19042211394776069.png)
+Picture : a PDF document with 3 highlighted areas (follow arrows - arrows aren't part of the document). You can notice that I use 3 different colors.
+![highlight annotate](https://sm3.photorapide.com/membres/5117/photos/hd/uty6xd.png)
 # tools
 The Redac's GUI adapts when you switch to PDF notebook. The only buttons available are _Undo, text-selection, snapshot, highlight, annotate, choose color_)
 
