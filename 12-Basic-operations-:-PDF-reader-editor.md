@@ -11,9 +11,9 @@ When your use PDF features of Redac, you get a decent PDF viewer+editor. The too
 Picture : a PDF document with 3 highlighted areas (follow arrows - arrows aren't part of the document). You can notice that I use 3 different colors.
 ![highlight annotate](https://sm3.photorapide.com/membres/5117/photos/hd/uty6xd.png)
 # tools
-The Redac's GUI adapts when you switch to PDF notebook. The only buttons available are _Undo, text-selection, snapshot, highlight, annotate, choose color_)
+The Redac's GUI adapts when you switch to PDF notebook. The only buttons (from left to right) available are _Undo, text-selection, snapshot, highlight text, highlight any area, annotate, choose color_)
 
-![Pdf tools](https://nsa40.casimages.com/img/2021/05/13/210513032710455895.png)
+![Pdf tools](https://sm3.photorapide.com/membres/5117/photos/28kw40.png)
 
 
 # navigation inside PDF
